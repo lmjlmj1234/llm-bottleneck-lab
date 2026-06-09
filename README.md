@@ -16,8 +16,9 @@ LLM 推理性能基准测试工具集。
 | `benchmarks/benchmark_vllm_vs_hf.py` | 主 benchmark 脚本，对比 HF 和 vLLM |
 | `benchmarks/benchmark_practices.py` | 配套练习代码，4个实战练习 |
 | `benchmarks/benchmark_bottleneck.py` | 瓶颈分析脚本 |
-| `results/` | 测试结果和可视化图表 |
-| `reports/` | 分析报告 |
+| `results/` | 测试结果和可视化图表（CSV） |
+| `reports/` | 分析报告（vllm_vs_hf + bottleneck） |
+| `utils/` | 共享工具模块 |
 
 ## 快速开始
 
@@ -80,11 +81,15 @@ llm_bottleneck_lab/
 │   ├── benchmark_vllm_vs_hf.py
 │   ├── benchmark_practices.py
 │   └── benchmark_bottleneck.py
+├── utils/               # 共享工具模块
+│   └── benchmark_utils.py
 ├── results/             # 测试结果
 │   ├── vllm_vs_hf_results.csv
+│   ├── bottleneck_results.csv
 │   └── practice_viz_*.png
 ├── reports/            # 分析报告
-│   └── vllm_vs_hf_report.md
+│   ├── vllm_vs_hf_report.md
+│   └── bottleneck_report.md
 └── README.md
 ```
 
